@@ -1,0 +1,27 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:scrollbars="none">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout style="@style/Row" android:paddingStart="22dp" android:paddingEnd="10dp" android:paddingTop="6dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app" android:textColor="@color/ink" android:textSize="19sp" android:textFontWeight="700"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/made_for" android:textColor="@color/sub" android:textSize="13sp"/>
+      </LinearLayout>
+      <ImageButton android:id="@+id/settings" style="@style/Icon" android:src="@drawable/tune" android:contentDescription="@string/settings"/>
+    </LinearLayout>
+    <io.github.budsmultipoint.HeroView android:id="@+id/hero" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:importantForAccessibility="no"/>
+    <LinearLayout style="@style/Row" android:gravity="bottom" android:minHeight="132dp" android:paddingHorizontal="22dp" android:paddingBottom="18dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:accessibilityLiveRegion="polite">
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/ink" android:textSize="38sp" android:textFontWeight="900" android:lineSpacingMultiplier="0.92" android:includeFontPadding="false"/>
+        <TextView android:id="@+id/detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/sub" android:textSize="15sp"/>
+      </LinearLayout>
+      <Switch android:id="@+id/auto" style="@style/Toggle" android:contentDescription="@string/auto"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/sheet" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:background="@drawable/sheet" android:paddingHorizontal="22dp" android:paddingTop="16dp">
+      <Button android:id="@+id/fix" style="@style/Button" android:layout_width="match_parent" android:layout_marginBottom="10dp" android:visibility="gone"/>
+      <LinearLayout style="@style/Row" android:layout_marginBottom="4dp">
+        <TextView style="@style/Title" android:text="@string/recent"/>
+        <Button android:id="@+id/run" style="@style/Button" android:text="@string/run"/>
+      </LinearLayout>
+      <LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    </LinearLayout>
+  </LinearLayout>
+</ScrollView>

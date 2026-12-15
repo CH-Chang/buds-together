@@ -1,0 +1,44 @@
+<resources>
+  <string name="app">Buds Together</string>
+  <string name="made_for">For Galaxy Buds</string>
+  <string name="ready">Ready\nfor both</string>
+  <string name="ready_line">Ready for both</string>
+  <string name="ready_sub">Last set up %s</string>
+  <string name="working">Setting up</string>
+  <string name="working_sub">This takes a few seconds</string>
+  <string name="waiting">Waiting\nfor buds</string>
+  <string name="waiting_sub">Take them out to set up</string>
+  <string name="failed">That didn’t\nwork</string>
+  <string name="failed_line">That didn’t work</string>
+  <string name="failed_sub">Put them back and try again</string>
+  <string name="off">Turned off</string>
+  <string name="off_sub">Your buds work as usual</string>
+  <string name="auto">Automatic setup</string>
+  <string name="run">Set up now</string>
+  <string name="recent">Recent</string>
+  <string name="empty">Nothing here yet</string>
+  <string name="not_connected">Take your buds out first</string>
+  <string name="allow_nearby">Allow access to your buds</string>
+  <string name="allow_background">Allow battery use in the background</string>
+  <string name="settings">Settings</string>
+  <string name="language">Language</string>
+  <string name="appearance">Appearance</string>
+  <string name="follow">Phone</string>
+  <string name="light">Light</string>
+  <string name="dark">Dark</string>
+  <string name="notify">Notify me when ready</string>
+  <string name="log">Full log</string>
+  <string name="copy">Copy</string>
+  <string name="clear">Clear</string>
+  <string name="back">Back</string>
+  <string name="channel_result">Setup results</string>
+  <string name="channel_work">Setup in progress</string>
+  <string-array name="events">
+    <item>Setup done</item>
+    <item>Buds connected</item>
+    <item>Buds left</item>
+    <item>Setup didn’t work</item>
+    <item>Automatic setup on</item>
+    <item>Automatic setup off</item>
+  </string-array>
+</resources>

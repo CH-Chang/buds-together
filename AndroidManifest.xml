@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.budsmultipoint" android:versionCode="2" android:versionName="2.0">
+  <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="36"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <application android:label="@string/app" android:icon="@mipmap/ic_launcher" android:theme="@style/App" android:localeConfig="@xml/locales" android:allowBackup="false">
+    <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+    <activity android:name=".SettingsActivity"/>
+    <activity android:name=".LogActivity"/>
+    <receiver android:name=".BudsReceiver" android:exported="true">
+      <intent-filter>
+        <action android:name="android.bluetooth.device.action.ACL_CONNECTED"/>
+        <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED"/>
+      </intent-filter>
+    </receiver>
+    <service android:name=".SetupService" android:exported="false" android:foregroundServiceType="connectedDevice"/>
+  </application>
+</manifest>

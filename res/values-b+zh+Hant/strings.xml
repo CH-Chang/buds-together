@@ -1,0 +1,44 @@
+<resources>
+  <string name="app">Buds 同時連線</string>
+  <string name="made_for">適用於 Galaxy Buds</string>
+  <string name="ready">可以\n同時連線</string>
+  <string name="ready_line">可以同時連線</string>
+  <string name="ready_sub">上次設定 %s</string>
+  <string name="working">設定中</string>
+  <string name="working_sub">等幾秒就好</string>
+  <string name="waiting">等待耳機</string>
+  <string name="waiting_sub">拿出耳機就會自動設定</string>
+  <string name="failed">這次沒成功</string>
+  <string name="failed_line">這次沒成功</string>
+  <string name="failed_sub">收回盒子再拿出來試試</string>
+  <string name="off">已關閉</string>
+  <string name="off_sub">耳機維持原本的行為</string>
+  <string name="auto">自動設定</string>
+  <string name="run">立即設定</string>
+  <string name="recent">最近紀錄</string>
+  <string name="empty">還沒有紀錄</string>
+  <string name="not_connected">請先拿出耳機</string>
+  <string name="allow_nearby">允許連接你的耳機</string>
+  <string name="allow_background">允許在背景使用電池</string>
+  <string name="settings">設定</string>
+  <string name="language">語言</string>
+  <string name="appearance">外觀</string>
+  <string name="follow">跟隨手機</string>
+  <string name="light">淺色</string>
+  <string name="dark">深色</string>
+  <string name="notify">完成時通知我</string>
+  <string name="log">完整紀錄</string>
+  <string name="copy">複製</string>
+  <string name="clear">清除</string>
+  <string name="back">返回</string>
+  <string name="channel_result">設定結果</string>
+  <string name="channel_work">設定進行中</string>
+  <string-array name="events">
+    <item>設定完成</item>
+    <item>耳機連上</item>
+    <item>耳機離開</item>
+    <item>設定沒成功</item>
+    <item>開啟自動設定</item>
+    <item>關閉自動設定</item>
+  </string-array>
+</resources>

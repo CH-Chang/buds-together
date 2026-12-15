@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+  <LinearLayout style="@style/Row" android:paddingHorizontal="8dp" android:paddingVertical="6dp">
+    <ImageButton android:id="@+id/back" style="@style/Icon" android:src="@drawable/back" android:contentDescription="@string/back"/>
+    <TextView style="@style/Title" android:textSize="20sp" android:text="@string/log"/>
+  </LinearLayout>
+  <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+    <LinearLayout android:id="@+id/sheet" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="16dp">
+      <LinearLayout style="@style/Card" android:paddingVertical="16dp">
+        <LinearLayout style="@style/Row">
+          <Button android:id="@+id/copy" style="@style/Button" android:text="@string/copy" android:textColor="@color/ink" android:background="@drawable/button_soft"/>
+          <Space android:layout_width="10dp" android:layout_height="1dp"/>
+          <Button android:id="@+id/clear" style="@style/Button" android:text="@string/clear" android:textColor="@color/ink" android:background="@drawable/button_soft"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+      </LinearLayout>
+    </LinearLayout>
+  </ScrollView>
+</LinearLayout>

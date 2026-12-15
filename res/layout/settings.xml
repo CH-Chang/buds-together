@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+  <LinearLayout style="@style/Row" android:paddingHorizontal="8dp" android:paddingVertical="6dp">
+    <ImageButton android:id="@+id/back" style="@style/Icon" android:src="@drawable/back" android:contentDescription="@string/back"/>
+    <TextView style="@style/Title" android:textSize="20sp" android:text="@string/settings"/>
+  </LinearLayout>
+  <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+    <LinearLayout android:id="@+id/sheet" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="16dp">
+      <LinearLayout style="@style/Card">
+        <LinearLayout style="@style/Row"><TextView style="@style/Title" android:text="@string/language"/></LinearLayout>
+        <RadioGroup android:id="@+id/languages" style="@style/Segments">
+          <RadioButton android:id="@+id/lang_follow" style="@style/Segment" android:text="@string/follow"/>
+          <RadioButton android:id="@+id/lang_zh" style="@style/Segment" android:text="繁體中文"/>
+          <RadioButton android:id="@+id/lang_en" style="@style/Segment" android:text="English"/>
+        </RadioGroup>
+      </LinearLayout>
+      <LinearLayout style="@style/Card">
+        <LinearLayout style="@style/Row"><TextView style="@style/Title" android:text="@string/appearance"/></LinearLayout>
+        <RadioGroup android:id="@+id/looks" style="@style/Segments">
+          <RadioButton android:id="@+id/look_follow" style="@style/Segment" android:text="@string/follow"/>
+          <RadioButton android:id="@+id/look_light" style="@style/Segment" android:text="@string/light"/>
+          <RadioButton android:id="@+id/look_dark" style="@style/Segment" android:text="@string/dark"/>
+        </RadioGroup>
+      </LinearLayout>
+      <LinearLayout style="@style/Card">
+        <LinearLayout style="@style/Row">
+          <TextView style="@style/Title" android:text="@string/notify"/>
+          <Switch android:id="@+id/notify" style="@style/Toggle" android:contentDescription="@string/notify"/>
+        </LinearLayout>
+      </LinearLayout>
+      <LinearLayout style="@style/Card">
+        <LinearLayout android:id="@+id/log" style="@style/Row" android:background="?android:selectableItemBackground">
+          <TextView style="@style/Title" android:text="@string/log"/>
+          <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/next" android:alpha="0.6"/>
+        </LinearLayout>
+      </LinearLayout>
+    </LinearLayout>
+  </ScrollView>
+</LinearLayout>
