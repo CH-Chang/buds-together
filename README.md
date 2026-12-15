@@ -44,4 +44,8 @@ ANDROID_HOME=~/Library/Android/sdk bash build.sh
 
 Raise `versionCode` and `versionName` in `AndroidManifest.xml`, then push a matching tag such as `v2.0`. The workflow signs the APK and publishes it.
 
+## License
+
+Copyright 2026 CH-Chang. Licensed under the [GNU General Public License v3.0](LICENSE).
+
 This project is not affiliated with Samsung.
