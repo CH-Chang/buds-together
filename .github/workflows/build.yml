@@ -1,0 +1,41 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Install Android SDK
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;36.0.0" "platforms;android-36" > /dev/null || test -d "$ANDROID_HOME/platforms/android-36"
+      - name: Check tag
+        if: github.ref_type == 'tag'
+        run: grep -q "android:versionName=\"${GITHUB_REF_NAME#v}\"" AndroidManifest.xml
+      - name: Build
+        env:
+          KEYSTORE: ${{ secrets.KEYSTORE }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE" ]; then echo "$KEYSTORE" | base64 -d > key.jks; fi
+          bash build.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: BudsTogether
+          path: build/BudsTogether.apk
+      - name: Release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" build/BudsTogether.apk --title "$GITHUB_REF_NAME" --generate-notes
